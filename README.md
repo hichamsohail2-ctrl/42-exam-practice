@@ -119,10 +119,3 @@ cc -Wall -Wextra -Werror ft_strlen.c main.c -o test
 ./rot_13 "abc"               # nop
 ```
 
-Check the Norm with:
-
-```bash
-norminette *.c
-```
-
----
